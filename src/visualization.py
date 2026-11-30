@@ -1,4 +1,3 @@
-
 import csv
 import os
 import matplotlib.pyplot as plt
@@ -38,19 +37,13 @@ def draw_conservation(data, output_folder):
 
     plt.figure(figsize=(12, 5))
     plt.plot(positions, values)
-    plt.xlim(1, 492)
-    plt.xticks(list(range(50, 451, 50)) + [492])
     plt.ylim(0, 1.05)
     plt.xlabel("Alignment position")
     plt.ylabel("Conservation")
     plt.title("RbcL Sequence Conservation")
     plt.grid(True)
     plt.tight_layout()
-
-    plt.savefig(
-        os.path.join(output_folder, "rbcl_conservation.png"),
-        dpi=300
-    )
+    plt.savefig(os.path.join(output_folder, "rbcl_conservation.png"), dpi=300)
     plt.close()
 
 
@@ -69,18 +62,12 @@ def draw_entropy(data, output_folder):
 
     plt.figure(figsize=(12, 5))
     plt.plot(positions, values)
-    plt.xlim(1, 492)
-    plt.xticks(list(range(50, 451, 50)) + [492])
     plt.xlabel("Alignment position")
     plt.ylabel("Shannon entropy (bits)")
     plt.title("RbcL Sequence Diversity")
     plt.grid(True)
     plt.tight_layout()
-
-    plt.savefig(
-        os.path.join(output_folder, "rbcl_entropy.png"),
-        dpi=300
-    )
+    plt.savefig(os.path.join(output_folder, "rbcl_entropy.png"), dpi=300)
     plt.close()
 
 
@@ -95,19 +82,13 @@ def draw_sequence_coverage(data, output_folder):
 
     plt.figure(figsize=(12, 5))
     plt.plot(positions, counts)
-    plt.xlim(1, 492)
-    plt.xticks(list(range(50, 451, 50)) + [492])
     plt.xlabel("Alignment position")
     plt.ylabel("Number of sequences without gaps")
     plt.title("RbcL Alignment Coverage")
-    plt.ylim(0, 62)
+    plt.ylim(0, 200)
     plt.grid(True)
     plt.tight_layout()
-
-    plt.savefig(
-        os.path.join(output_folder, "rbcl_coverage.png"),
-        dpi=300
-    )
+    plt.savefig(os.path.join(output_folder, "rbcl_coverage.png"), dpi=300)
     plt.close()
 
 
