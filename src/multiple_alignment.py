@@ -5,8 +5,8 @@ from pairwise_alignment import needleman_wunsch
 INPUT_PATH=os.path.join("data","processed","rbcl_alignment_input.fasta")
 OUTPUT_PATH=os.path.join("data","processed","rbcl_aligned.fasta")
 
-# 최초 검증은 10개, 성공 후 60개로 변경
-LIMIT=60
+# 최초 검증은 10개, 성공 후 60개로 변경, 이후 194개로 확장
+LIMIT=194
 
 
 def read_fasta(file_path):
