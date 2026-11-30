@@ -63,9 +63,10 @@ Center-Star와 MAFFT 결과는 정렬 길이와 gap 수가 서로 달랐다. Cen
 
 ## 6. 참고 자료 및 추가 학습 기록
 
+- Campbell Biology 교재를 참고했으나, 참고한 장·절·페이지는 현재 기억나지 않아 구체적인 범위는 기재하지 않았다.
 - NCBI Protein: https://www.ncbi.nlm.nih.gov/protein/
 - NCBI Taxonomy: https://www.ncbi.nlm.nih.gov/taxonomy
 - MAFFT 공식 사이트: https://mafft.cbrc.jp/alignment/software/
 - Clustal Omega: https://www.ebi.ac.uk/Tools/msa/clustalo/
 
-Campbell Biology 교재의 실제 참고 장·절·페이지는 이 최종 파일에서 확인되지 않아 특정 페이지를 기재하지 않았다. 교재를 직접 참고한 경우 해당 정보를 별도로 추가해야 한다.
+교재의 구체적인 참고 범위는 확인 가능한 경우에만 추후 보완한다.
