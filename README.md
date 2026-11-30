@@ -91,6 +91,8 @@ RbcL(Ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit)은 광합성
 
 ## 6. 프로젝트 구조
 
+현재 GitHub 저장소에 등록된 파일을 기준으로 정리한 구조입니다. 실제 실행 후 생성되는 결과 파일과 실행 전부터 저장소에 포함된 파일은 구분해서 확인해야 합니다.
+
 ```text
 202603598-RbcL-Sequence/
 ├── data/
@@ -105,6 +107,12 @@ RbcL(Ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit)은 광합성
 │       ├── rbcl_cleaning_report.csv
 │       ├── rbcl_alignment_input.fasta
 │       └── rbcl_aligned.fasta
+├── docs/
+│   ├── AI_USAGE_LOG.md
+│   ├── BIOLOGY_LEARNING_RECORD.md
+│   └── TESTING_AND_VALIDATION.md
+├── results/
+│   └── (분석 그래프 저장 위치)
 ├── src/
 │   ├── data_collection.py
 │   ├── sequence_check.py
@@ -113,26 +121,81 @@ RbcL(Ribulose-1,5-bisphosphate carboxylase/oxygenase large subunit)은 광합성
 │   ├── cleaned_data_check.py
 │   ├── prepare_alignment.py
 │   ├── pairwise_alignment.py
-│   └── multiple_alignment.py
+│   ├── multiple_alignment.py
+│   ├── conservation_analysis.py
+│   └── visualization.py
 └── README.md
 ```
 
+### 주요 폴더와 파일의 역할
+
+- `data/raw/`: 수집한 원본 단백질 FASTA 파일을 보관합니다.
+- `data/metadata/`: 원본 서열에 대응하는 accession, 생물종, 길이, partial 여부 등의 메타데이터를 보관합니다.
+- `data/processed/`: 정제, 정렬 준비 및 다중 서열 정렬 결과를 저장합니다.
+- `src/`: 데이터 수집·검사·정제·정렬·보존성 분석·시각화 코드가 들어 있습니다.
+- `docs/`: 생물학 학습 기록, AI 활용 기록, 테스트 및 검증 기록을 보관합니다.
+- `results/`: 보존성·다양성·정렬 범위 그래프를 저장합니다.
+
+주요 처리 파일의 연결 관계는 다음과 같습니다.
+
+| 스크립트 | 주요 입력 | 주요 출력 또는 역할 |
+|---|---|---|
+| `data_collection.py` | NCBI Protein | `rbcl_raw.fasta`, `rbcl_metadata.csv` |
+| `sequence_check.py` | `rbcl_raw.fasta` | 원본 서열의 길이·문자·중복 검사 |
+| `data_validation.py` | `rbcl_raw.fasta`, `rbcl_metadata.csv` | FASTA와 CSV 대응 관계 검사 |
+| `data_cleaning.py` | `rbcl_landplants_raw.fasta`, `rbcl_landplants_metadata.csv` | `rbcl_cleaned.fasta`, `rbcl_cleaning_report.csv` |
+| `cleaned_data_check.py` | `rbcl_cleaned.fasta` 및 육상식물 메타데이터 | 정제 후보의 길이·중복 검사 |
+| `prepare_alignment.py` | `rbcl_cleaned.fasta` | `rbcl_alignment_input.fasta` |
+| `pairwise_alignment.py` | 코드 내부의 예시 서열 | Needleman-Wunsch 단일 쌍 정렬 예시 |
+| `multiple_alignment.py` | `rbcl_alignment_input.fasta` | `rbcl_aligned.fasta` |
+| `conservation_analysis.py` | `rbcl_aligned.fasta` | `rbcl_conservation.csv` |
+| `visualization.py` | `rbcl_conservation.csv` | `results/` 내 PNG 그래프 3개 |
+
+현재 저장소의 코드에서는 `data_collection.py`와 `data_validation.py`가 `rbcl_raw.fasta` 및 `rbcl_metadata.csv`를 사용하지만, 육상식물 분석 파이프라인의 `data_cleaning.py`와 `cleaned_data_check.py`는 `rbcl_landplants_raw.fasta` 및 `rbcl_landplants_metadata.csv`를 사용합니다. 따라서 두 데이터 파일 묶음을 같은 파일인 것처럼 혼용하지 않아야 합니다.
+
 ## 7. 실행 순서
 
-프로젝트 최상위 폴더에서 아래 명령을 순서대로 실행합니다.
+모든 명령은 프로젝트 최상위 폴더에서 실행합니다. 현재 300개 육상식물 레코드에서 정제된 194개 정렬 후보를 이어서 분석하는 경우에는 이미 만들어진 원본 데이터와 정제 결과를 다시 수집·생성할 필요가 없습니다.
+
+### A. 기존 원본 데이터부터 전체 과정을 다시 수행할 때
+
+아래 첫 세 명령은 `rbcl_raw.fasta` 데이터 묶음에 대한 수집 및 검사 과정입니다.
 
 ```powershell
 python src/data_collection.py
 python src/sequence_check.py
 python src/data_validation.py
+```
+
+주의: 현재 저장소 코드에서 위 수집 스크립트는 `rbcl_raw.fasta`와 `rbcl_metadata.csv`를 생성합니다. 아래 육상식물 정제 단계는 별도의 `rbcl_landplants_raw.fasta`와 `rbcl_landplants_metadata.csv`를 입력으로 사용하므로, 해당 육상식물 파일이 준비되어 있어야 합니다.
+
+### B. 현재 육상식물 데이터의 정제부터 수행할 때
+
+```powershell
 python src/data_cleaning.py
 python src/cleaned_data_check.py
 python src/prepare_alignment.py
-python src/pairwise_alignment.py
-python src/multiple_alignment.py
 ```
 
-각 스크립트의 입력 및 출력 경로는 코드에 정의되어 있습니다. 데이터 수집 스크립트는 NCBI에 접속하므로 네트워크 연결이 필요합니다. 이미 수집한 데이터를 검사하거나 정렬하는 단계에서는 해당 입력 파일이 프로젝트 폴더에 있어야 합니다.
+실행 후 정제 후보와 정렬 입력 수를 확인합니다. 현재 공유된 실행 기록은 300개 수집 → 정제 후보 201개 → 길이 기준 추가 제외 7개 → 정렬 후보 194개입니다.
+
+### C. 정렬 및 보존성 분석
+
+```powershell
+python src/pairwise_alignment.py
+python src/multiple_alignment.py
+python src/conservation_analysis.py
+python src/visualization.py
+```
+
+- `pairwise_alignment.py`는 함수 구현을 확인하기 위한 독립 실행 예시입니다. 실제 다중 서열 정렬에서도 이 파일의 `needleman_wunsch()` 함수가 불러와집니다. 따라서 독립 실행은 필수 단계가 아닙니다.
+- `multiple_alignment.py`는 정렬 입력 파일을 읽어 `rbcl_aligned.fasta`를 생성합니다.
+- `conservation_analysis.py`는 정렬 FASTA를 읽어 위치별 보존성 및 Shannon entropy 등을 CSV로 저장합니다.
+- `visualization.py`는 보존성 CSV를 읽어 그래프를 `results/`에 저장합니다.
+
+현재 `visualization.py`에는 과거 60개 정렬 결과에 맞춘 위치 범위(492)와 서열 수 기준(55, 62)이 코드에 고정되어 있습니다. 따라서 194개 정렬 결과에 그대로 적용하기 전에 정렬 길이와 표시 기준을 새 결과에 맞게 수정해야 합니다.
+
+데이터 수집에는 인터넷 연결이 필요합니다. 정제·정렬·보존성 분석·시각화는 각 단계의 입력 파일이 프로젝트 폴더에 존재해야 실행할 수 있습니다.
 
 ## 8. 현재 진행 상황
 
