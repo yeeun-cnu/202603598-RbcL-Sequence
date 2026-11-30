@@ -1,4 +1,32 @@
 ﻿accession,organism,sequence_length,partial,status
+YHJ58853.1,Carya dabieshanensis,475,False,Selected
+YHJ58604.1,Carya dabieshanensis,475,False,Selected
+YHJ36124.1,Sinopodophyllum hexandrum,475,False,Selected
+YHJ23326.1,Asplenium capillipes,475,False,Selected
+YHJ23224.1,Asplenium griffithianum,475,False,Selected
+YHI94072.1,Magnolia lawiana,475,False,Selected
+YDV74791.1,Sambucus canadensis,475,False,Selected
+CAS4742142.1,Iris cryptoruthenica,486,False,Selected
+YHI94158.1,Erysimum croceum,479,False,Selected
+YHI93987.1,Malus domestica,475,False,Selected
+YHI93091.1,Pittosporum podocarpum,475,False,Selected
+YHI85123.1,Alpinia zerumbet,245,True,Excluded: partial
+YHC62883.1,Dioscorea nipponica,477,False,Selected
+YHC62799.1,Dioscorea quinquelobata,477,False,Selected
+YCJ19719.1,Pindorama auna,475,False,Selected
+YHF97356.1,Ligularia fischeri,485,False,Selected
+YHF97269.1,Ligularia fischeri var. spiciformis,485,False,Selected
+YHF97182.1,Ligularia stenocephala,485,False,Selected
+YHF97095.1,Ligularia fischeri,485,False,Selected
+YHF97008.1,Ligularia fischeri,485,False,Selected
+YGP06841.1,Adinandra nitida,475,False,Selected
+YHI63458.1,Lachnophyllum gossypinum,492,False,Selected
+YHI63372.1,Oryza glaberrima,477,False,Selected
+YHI63225.1,Hymenasplenium hondoense,475,False,Selected
+YHI61984.1,Suaeda japonica,475,False,Selected
+YHI61900.1,Suaeda maritima,475,False,Selected
+YHI61776.1,Arisaema yunnanense,480,False,Selected
+YHI60553.1,Primulina dongguanica,480,False,Selected
 YHI48827.1,Chlorophytum nepalense,99,True,Excluded: partial
 YHI48826.1,Chlorophytum nepalense,99,True,Excluded: partial
 YHI44192.1,Centella asiatica,484,False,Selected
@@ -99,3 +127,175 @@ YHI07035.1,Camellia gilbertii,475,False,Selected
 YHI06947.1,Camellia nitidissima,475,False,Selected
 YHI06859.1,Camellia nitidissima,475,False,Selected
 YHI06769.1,Camellia piloflora,475,False,Selected
+YHI06679.1,Camellia piloflora,475,False,Selected
+YHI06591.1,Camellia furfuracea,475,False,Selected
+YHI06501.1,Camellia indochinensis var. tunghinensis,475,False,Selected
+YHI06411.1,Camellia longtousanica (nom. ined.),475,False,Selected
+YHI06321.1,Camellia sinensis var. dehungensis,475,False,Selected
+YHI06235.1,Camellia sinensis var. assamica,475,False,Selected
+YHI06147.1,Camellia luteoflora,467,False,Selected
+YHI06056.1,Camellia huana,475,False,Selected
+YHI05968.1,Camellia furfuracea,475,False,Selected
+YHI05875.1,Camellia chrysanthoides,475,False,Selected
+YHI05782.1,Camellia chrysanthoides,475,False,Selected
+YHI05694.1,Camellia nitidissima,475,False,Selected
+YHI05606.1,Camellia pubipetala,475,False,Selected
+YHI05521.1,Camellia longipedicellata,475,False,Selected
+YHI05433.1,Camellia pubipetala,475,False,Selected
+YHI05343.1,Camellia rostrata,475,False,Selected
+YHI05256.1,Camellia pingguoensis,475,False,Selected
+YHI05169.1,Camellia pingguoensis,475,False,Selected
+YHI05082.1,Camellia pingguoensis,475,False,Selected
+YHI04991.1,Camellia debaoensis,475,False,Selected
+YHI04904.1,Camellia mingii,475,False,Selected
+YHI04815.1,Camellia pingguoensis var. terminalis,475,False,Selected
+YHI04726.1,Camellia pingguoensis var. terminalis,475,False,Selected
+YHI04633.1,Camellia achrysantha,475,False,Selected
+YHI04542.1,Camellia enchengensis (nom. ined.),475,False,Selected
+YHI04452.1,Camellia impressinervis,475,False,Selected
+YHI04361.1,Camellia impressinervis,475,False,Selected
+YHI04271.1,Camellia flavida,475,False,Selected
+YHI04181.1,Camellia flavida,475,False,Selected
+YHI04091.1,Camellia limonia f. obovata,475,False,Selected
+YHI04002.1,Camellia limonia f. obovata,475,False,Selected
+YHI03912.1,Camellia flavida,475,False,Selected
+YHI03823.1,Camellia achrysantha,475,False,Selected
+YHI03730.1,Camellia chrysanthoides,475,False,Selected
+YHI03640.1,Camellia ptilosperma,475,False,Selected
+YHI03550.1,Camellia ptilosperma,475,False,Selected
+YHI03457.1,Camellia chrysanthoides,475,False,Selected
+YHI03369.1,Camellia perpetua,475,False,Selected
+YHI03276.1,Camellia chrysanthoides,475,False,Selected
+YHI03185.1,Camellia sp.,475,False,Selected
+YHI03094.1,Camellia sp.,475,False,Selected
+YHI03003.1,Camellia sp.,475,False,Selected
+YHI02915.1,Camellia euphlebia,475,False,Selected
+YHI02822.1,Camellia chrysanthoides,475,False,Selected
+YHI02734.1,Camellia pubipetala,475,False,Selected
+YHI02641.1,Camellia chrysanthoides,475,False,Selected
+YHI02548.1,Camellia chrysanthoides,475,False,Selected
+YHI02455.1,Camellia chrysanthoides,475,False,Selected
+YHI02362.1,Camellia chrysanthoides,475,False,Selected
+YHI02269.1,Camellia achrysantha,475,False,Selected
+YHI02181.1,Camellia euphlebia,475,False,Selected
+YHI02091.1,Camellia indochinensis var. tunghinensis,475,False,Selected
+YHI02003.1,Camellia amplexicaulis,475,False,Selected
+YHI01915.1,Camellia nitidissima,475,False,Selected
+YHI01827.1,Camellia nitidissima,475,False,Selected
+YHI01739.1,Camellia pubipetala,475,False,Selected
+YHI01651.1,Camellia nitidissima,475,False,Selected
+YHI01558.1,Camellia chrysanthoides,475,False,Selected
+YHI01465.1,Camellia chrysanthoides,475,False,Selected
+YHI01379.1,Camellia hirsuta,475,False,Selected
+YHI01289.1,Camellia petelotii var. microcarpa,475,False,Selected
+YHI01199.1,Camellia petelotii var. microcarpa,475,False,Selected
+YHI01109.1,Camellia rostrata,475,False,Selected
+YHI01019.1,Camellia flavida,475,False,Selected
+YHI00931.1,Camellia nitidissima,475,False,Selected
+YHI00841.1,Camellia flavida,475,False,Selected
+YHI00751.1,Camellia rostrata,475,False,Selected
+YHI00663.1,Camellia nitidissima,475,False,Selected
+YHI00572.1,Camellia enchengensis (nom. ined.),475,False,Selected
+YHI00485.1,Camellia achrysantha,475,False,Selected
+YHH76359.1,Origanum sp.,184,True,Excluded: partial
+YHH76358.1,Origanum sp.,184,True,Excluded: partial
+YHH76357.1,Origanum sp.,184,True,Excluded: partial
+YHH76356.1,Origanum sp.,184,True,Excluded: partial
+YHH76355.1,Origanum sp.,184,True,Excluded: partial
+YHH76354.1,Origanum sp.,184,True,Excluded: partial
+YHH76353.1,Origanum sp.,184,True,Excluded: partial
+YHH76352.1,Origanum sp.,184,True,Excluded: partial
+YHH76351.1,Origanum sp.,184,True,Excluded: partial
+YHH76350.1,Origanum sp.,184,True,Excluded: partial
+YHH76349.1,Origanum sp.,184,True,Excluded: partial
+YHH76348.1,Origanum sp.,184,True,Excluded: partial
+YHH76347.1,Origanum sp.,184,True,Excluded: partial
+YHH76346.1,Origanum sp.,184,True,Excluded: partial
+YHH76345.1,Origanum sp.,184,True,Excluded: partial
+YHH76344.1,Origanum sp.,184,True,Excluded: partial
+YHH76343.1,Origanum sp.,184,True,Excluded: partial
+YHH76342.1,Origanum vulgare subsp. virens,184,True,Excluded: partial
+YHH76341.1,Origanum sp.,184,True,Excluded: partial
+YHH76340.1,Origanum sp.,184,True,Excluded: partial
+YHH76339.1,Origanum sp.,184,True,Excluded: partial
+YHH76338.1,Origanum sp.,184,True,Excluded: partial
+YHH76337.1,Origanum sp.,184,True,Excluded: partial
+YHH76336.1,Origanum sp.,184,True,Excluded: partial
+YHH76335.1,Origanum sp.,179,True,Excluded: partial
+YHH76334.1,Origanum sp.,184,True,Excluded: partial
+YHH76333.1,Origanum sp.,184,True,Excluded: partial
+YHH76332.1,Origanum sp.,184,True,Excluded: partial
+YHH76331.1,Origanum sp.,184,True,Excluded: partial
+YHH76330.1,Origanum sp.,184,True,Excluded: partial
+YHH76329.1,Origanum sp.,184,True,Excluded: partial
+YHH76328.1,Origanum sp.,184,True,Excluded: partial
+YHH76327.1,Origanum sp.,184,True,Excluded: partial
+YHH76326.1,Origanum sp.,184,True,Excluded: partial
+YHH76325.1,Origanum sp.,184,True,Excluded: partial
+YHH76324.1,Origanum sp.,184,True,Excluded: partial
+YHH76323.1,Origanum sp.,184,True,Excluded: partial
+YHH76322.1,Origanum sp.,184,True,Excluded: partial
+YHH76321.1,Origanum sp.,184,True,Excluded: partial
+YHH76320.1,Origanum sp.,184,True,Excluded: partial
+YHH76319.1,Origanum sp.,184,True,Excluded: partial
+YHH76318.1,Origanum sp.,184,True,Excluded: partial
+YHH76317.1,Origanum sp.,184,True,Excluded: partial
+YHH76316.1,Origanum sp.,184,True,Excluded: partial
+YHH76315.1,Origanum sp.,184,True,Excluded: partial
+YHH76314.1,Origanum sp.,184,True,Excluded: partial
+YHH76313.1,Origanum sp.,184,True,Excluded: partial
+YHH76312.1,Origanum sp.,184,True,Excluded: partial
+YHH76311.1,Origanum sp.,184,True,Excluded: partial
+YHH76310.1,Origanum sp.,184,True,Excluded: partial
+YHH76309.1,Origanum sp.,184,True,Excluded: partial
+YHH76308.1,Origanum sp.,184,True,Excluded: partial
+YHH76307.1,Origanum sp.,184,True,Excluded: partial
+YHH76306.1,Origanum sp.,184,True,Excluded: partial
+YHH76305.1,Origanum sp.,184,True,Excluded: partial
+YHH76304.1,Origanum sp.,184,True,Excluded: partial
+YHH76303.1,Origanum sp.,184,True,Excluded: partial
+YHH76302.1,Origanum sp.,184,True,Excluded: partial
+YHH76301.1,Origanum sp.,184,True,Excluded: partial
+YHH76300.1,Origanum sp.,184,True,Excluded: partial
+YHH76299.1,Origanum sp.,184,True,Excluded: partial
+KAO3521688.1,Corchorus olitorius,246,False,Selected: review length
+KAO3511652.1,Corchorus olitorius,387,False,Selected: review length
+KAO3507691.1,Corchorus olitorius,272,False,Selected: review length
+KAO3499662.1,Corchorus olitorius,134,False,Selected: review length
+YHH49970.1,Vitis vinifera,475,False,Selected
+YHH49884.1,Vitis vinifera,475,False,Selected
+YHH49798.1,Vitis vinifera,475,False,Selected
+YHH49712.1,Vitis vinifera,475,False,Selected
+YHH49626.1,Vitis vinifera,475,False,Selected
+YHH49540.1,Vitis vinifera,475,False,Selected
+YHH49454.1,Vitis vinifera,475,False,Selected
+YHH49368.1,Vitis vinifera,475,False,Selected
+YHH49282.1,Vitis vinifera,475,False,Selected
+YHH49196.1,Vitis vinifera,475,False,Selected
+YHH49110.1,Vitis vinifera,475,False,Selected
+YHH49024.1,Vitis vinifera,475,False,Selected
+YHH48938.1,Vitis vinifera,475,False,Selected
+YHH48852.1,Vitis vinifera,475,False,Selected
+YHH48766.1,Vitis vinifera,475,False,Selected
+YHH48680.1,Vitis vinifera,475,False,Selected
+YHH48594.1,Vitis vinifera,475,False,Selected
+YHH48508.1,Vitis vinifera,475,False,Selected
+YHH48422.1,Vitis vinifera,475,False,Selected
+YHH48336.1,Vitis vinifera,475,False,Selected
+YHH48250.1,Vitis vinifera,475,False,Selected
+YHH48164.1,Vitis vinifera,475,False,Selected
+YHH48078.1,Vitis vinifera,475,False,Selected
+YHH47992.1,Vitis vinifera,475,False,Selected
+YHH47906.1,Vitis vinifera,475,False,Selected
+YHH47820.1,Vitis vinifera,475,False,Selected
+YHH47734.1,Vitis vinifera,475,False,Selected
+YHB16915.1,Ottelia jingxiensis,484,False,Selected
+YGY48695.1,Telosma pallida,475,False,Selected
+YGX93342.1,Kushengia yunnanensis,475,False,Selected
+YHB19847.1,Ulota robusta,475,False,Selected
+YFC62968.1,Androsace runcinata,475,False,Selected
+XUS45725.1,Mappianthus iodoides,475,False,Selected
+WNH34892.1,Androsace selago,475,False,Selected
+WNH34805.1,Androsace robusta,475,False,Selected
+WNH34718.1,Androsace selago,475,False,Selected
+WNH34631.1,Androsace selago,475,False,Selected
